@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sindhuli-maps: land cover and hazard screening maps for Sindhuli, Nepal"
+type: software
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+version: 0.1.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/chara1243/sindhuli-maps"
+url: "https://chara1243.github.io/sindhuli-maps/"
