@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sindhuli-maps"
+version = "0.1.0"
+description = "Study-area, land cover, landslide and flood screening maps for Sindhuli, Nepal"
+readme = "README.md"
+authors = [{name = "Charan Bhattarai"}]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["earthengine-api", "geopandas", "requests", "numpy", "pandas", "shapely>=2", "matplotlib", "pyproj"]
+
+[project.urls]
+Homepage = "https://chara1243.github.io/sindhuli-maps/"
+Repository = "https://github.com/chara1243/sindhuli-maps"
+
+[project.scripts]
+sindhuli-maps = "sindhuli_maps.__main__:main"
