@@ -1,0 +1,8 @@
+earthengine-api
+geopandas
+requests
+numpy
+pandas
+shapely>=2
+matplotlib
+pyproj
